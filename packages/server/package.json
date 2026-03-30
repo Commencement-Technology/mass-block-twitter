@@ -18,7 +18,7 @@
     "dotenv": "^16.4.7",
     "drizzle-orm": "^0.39.3",
     "es-toolkit": "^1.32.0",
-    "hono": "^4.6.18",
+    "hono": "^4.11.7",
     "hono-rate-limiter": "^0.4.2",
     "openai": "^4.87.3",
     "pg": "^8.16.3",
